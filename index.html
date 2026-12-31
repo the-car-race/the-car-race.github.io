@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Car Race | Official Game</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#080d18;color:#f3f6ff;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 6%;background:#0b1425f2;border-bottom:1px solid #24446c;backdrop-filter:blur(12px)}
+.brand{font-size:22px;font-weight:900;font-style:italic;letter-spacing:-1px}
+.brand span{color:#ff3854}
+nav .links{display:flex;gap:22px;color:#c3d4ed;font-size:14px}
+a:hover{color:#63d6ff}
+.hero{min-height:560px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:55px 6%;overflow:hidden;background:radial-gradient(ellipse at 76% 40%,#164d91,transparent 52%),repeating-linear-gradient(125deg,#101d34 0 72px,#13243d 73px 75px,#0b1222 76px 115px)}
+.tag{display:inline-block;color:#66d8ff;border:1px solid #287cb8;background:#0d2848;border-radius:30px;padding:8px 15px;font-size:12px;font-weight:700;letter-spacing:2px}
+h1{font-size:clamp(52px,7.6vw,110px);font-style:italic;font-weight:900;line-height:.9;letter-spacing:-.065em;margin:25px 0 20px}
+h1 span{color:#ff3854}
+p{color:#b6c8e0;line-height:1.65}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
+.button{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:10px;background:linear-gradient(135deg,#ef3450,#b41035);border:1px solid #ff6177;font-weight:800;box-shadow:0 0 22px #ff284335}
+.button:hover{color:white;filter:brightness(1.15)}
+.secondary{background:#112943;border-color:#287db8;box-shadow:none}
+.credit,.small{font-size:13px;color:#94aac9}
+.art{position:relative;display:flex;justify-content:center;align-items:center}
+.art img{display:block;width:min(100%,470px);height:auto;border-radius:22px;border:1px solid #398fe0;box-shadow:0 0 38px #168cff55,0 20px 55px #0009}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(12px,5vw,70px);padding:24px;background:#0c1729;border-block:1px solid #213c5e;text-align:center}
+.stats strong{display:block;color:#57cdff;font-size:24px;font-style:italic}
+.stats span{color:#aabdd8;font-size:11px;letter-spacing:1.5px}
+section{padding:55px 6%}
+.eyebrow{color:#58caff;font-weight:bold;font-size:12px;letter-spacing:2px}
+h2{font-size:clamp(30px,4vw,52px);font-style:italic;margin:10px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:22px;border:1px solid #24486e;border-radius:15px;background:linear-gradient(145deg,#13253f,#0b1424)}
+.card h3{margin:0 0 8px}
+.card p{margin:0}
+.download{margin:0 6% 45px;text-align:center;border:1px solid #285d95;border-radius:20px;padding:35px 18px;background:radial-gradient(ellipse at top,#163c6c,#0c1627 75%)}
+footer{text-align:center;color:#93a9c6;border-top:1px solid #213952;padding:24px;font-size:13px}
+@media(max-width:760px){nav{padding:14px 5%}.brand{font-size:17px}nav .links{gap:10px;font-size:12px}.hero{grid-template-columns:1fr;gap:25px;padding:35px 6%;min-height:auto}.art img{max-width:330px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.creator{display:inline-flex;flex-direction:column;gap:4px;margin-top:12px;padding:12px 18px;border-left:3px solid #ff3854;background:linear-gradient(90deg,#163858aa,transparent)}.creator span{color:#63d6ff;font-size:11px;font-weight:800;letter-spacing:2.5px}.creator strong{color:#fff;font-size:clamp(25px,3vw,40px);font-weight:900;font-style:italic;letter-spacing:-1px;text-shadow:0 0 18px #3abaff66}.creator small{color:#b6c8e0;font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#home">THE CAR <span>RACE</span></a>
+  <div class="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#download">Download</a></div>
+</nav>
+<main>
+<header class="hero" id="home">
+  <div>
+    <div class="tag">OFFICIAL GAME WEBSITE</div>
+    <h1>THE CAR<br><span>RACE</span></h1>
+    <p>Race your supercar, challenge AI rivals and upgrade your ride in a 3D racing game for Android.</p>
+    <div class="actions"><a class="button" href="#download">Download APK</a><a class="button secondary" href="#features">Explore Game</a></div>
+    <div class="creator"><span>GAME CREATOR</span><strong>Aryan Pandey</strong><small>Developer of The Car Race</small></div>
+  </div>
+  <div class="art"><img src="game-icon.png" alt="The Car Race yellow supercar game icon"></div>
+</header>
+<div class="stats">
+  <div><strong>10</strong><span>RACERS</span></div>
+  <div><strong>3</strong><span>DIFFICULTIES</span></div>
+  <div><strong>2–5</strong><span>LAPS</span></div>
+  <div><strong>Android</strong><span>PLATFORM</span></div>
+</div>
+<section id="features">
+  <div class="eyebrow">GAME FEATURES</div><h2>Built for racing</h2>
+  <div class="grid">
+    <article class="card"><h3>3D Racing</h3><p>Race against nine AI drivers on a large stadium circuit.</p></article>
+    <article class="card"><h3>Car Garage</h3><p>Customize paint and upgrade acceleration, brakes and handling.</p></article>
+    <article class="card"><h3>Driver Progress</h3><p>Earn coins and XP, level up and challenge harder opponents.</p></article>
+    <article class="card"><h3>Camera Views</h3><p>Switch between chase, bonnet and cockpit cameras.</p></article>
+    <article class="card"><h3>Touch Controls</h3><p>Play in landscape with customizable mobile controls.</p></article>
+    <article class="card"><h3>Race Modes</h3><p>Choose Easy, Medium or Hard and set your lap count.</p></article>
+  </div>
+</section>
+<div class="download" id="download">
+  <div class="eyebrow">ANDROID</div><h2>Download The Car Race</h2>
+  <p>Download the official signed Android release.</p>
+  <a class="button" id="apk-download" href="./downloads/The-Car-Race-Mobile-V1.0.apk" download>Download Android APK</a>
+  <p class="small">Version 1.0 · Android APK</p>
+</div>
+</main>
+<footer>© 2026 Aryan Pandey · The Car Race<br>All rights reserved. Third-party assets retain their respective rights.</footer>
+<script>
+(function () {
+  // GitHub Pages downloads use the matching GitHub Release asset.
+  if (!location.hostname.endsWith(".github.io")) return;
+  const owner = location.hostname.slice(0, -".github.io".length);
+  const firstPart = location.pathname.split("/").filter(Boolean)[0];
+  const repo = firstPart && firstPart !== "index.html" ? firstPart : owner + ".github.io";
+  document.getElementById("apk-download").href =
+    "https://github.com/" + encodeURIComponent(owner) + "/" + encodeURIComponent(repo) +
+    "/releases/download/v1.0/The-Car-Race-Mobile-V1.0.apk";
+})();
+</script>
+</body>
+</html>
+
+
